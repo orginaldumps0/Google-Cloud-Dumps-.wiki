@@ -4,7 +4,7 @@ Google Cloud certification can help you demonstrate your cloud computing skills 
 
 ## Choose the Right Certification
 
-Start by selecting a certification that matches your skills and career goals. Popular options include Cloud Digital Leader, Associate [[text](url)](https://www.tumblr.com/onlinecertificationexam/831081005804863488/google-cloud-dumps-and-certification-preparation?source=share), Professional Cloud Architect, and Professional Data Engineer.
+Start by selecting a certification that matches your skills and career goals. Popular options include Cloud Digital Leader, Associate [(url)](https://www.tumblr.com/onlinecertificationexam/831081005804863488/google-cloud-dumps-and-certification-preparation?source=share), Professional Cloud Architect, and Professional Data Engineer.
 
 ## Follow a Structured Study Plan
 
